@@ -1,17 +1,16 @@
-
 {
     "name": "Meine To-do-App",
     "short_name": "Meine To-dos",
     "description": "Eine einfache App zum Organisieren deiner Aufgaben.",
     "start_url": "./index.html",
     "scope": "./",
-    "display": "standalone",
+    "display": "HIER RICHTEN CODE EINFÜGEN",
     "background_color": "#f1f5f9",
-    "theme_color": "#17243b",
+    "theme_color": "HIER FARBE EINFÜGEN",
     "lang": "de",
     "icons": [
         {
-            "src": "./icon.svg",
+            "src": "./icons.svg",
             "sizes": "any",
             "type": "image/svg+xml",
             "purpose": "any"
