@@ -1,12 +1,8 @@
 const CACHE_NAME = "todo-pwa-v1";
 
-// Dateien, die offline verfügbar sein sollen
+// Aufgabe: Füge die Dateien ein , die offline verfügbar sein sollen
 const FILES_TO_CACHE = [
-    "index.html",
-    "style.css",
-    "script.js",
-    "manifest.json",
-    "icons.svg"
+    //hier Dateien einfügen
 ];
 
 // Installation des Service Workers

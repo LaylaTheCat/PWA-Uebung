@@ -115,12 +115,6 @@ todoForm.addEventListener("submit", (event) => {
 // App starten
 renderTodos();
 
-// Service Worker registrieren
-if ("serviceWorker" in navigator) {
-    window.addEventListener("load", () => {
-        navigator.serviceWorker.register("./service-worker.js")
-            .catch(error => {
-                console.error("Service Worker Fehler:", error);
-            });
-    });
-}
+// TODO 2:
+// Service Worker registrieren.
+// Tipp: navigator.serviceWorker.register()
