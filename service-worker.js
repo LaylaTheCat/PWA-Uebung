@@ -1,4 +1,3 @@
-
 const CACHE_NAME = "todo-pwa-v1";
 
 // Dateien, die offline verfügbar sein sollen
@@ -19,7 +18,9 @@ self.addEventListener("install", (event) => {
                 file => new URL(file, self.registration.scope).href
             );
 
-            return cache.addAll(urls);
+            // AUFGABE 1:
+            // Fügt die Dateien zum Cache hinzu.
+
         })
     );
 
