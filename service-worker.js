@@ -1,8 +1,8 @@
 const CACHE_NAME = "todo-pwa-v1";
 
-// Aufgabe: Füge die Dateien ein , die offline verfügbar sein sollen
+// AUFGABE 3: Füge die Dateien ein , die offline verfügbar sein sollen
 const FILES_TO_CACHE = [
-    //hier Dateien einfügen
+    //hier Dateien Namen einfügen
 ];
 
 // Installation des Service Workers
@@ -14,8 +14,7 @@ self.addEventListener("install", (event) => {
                 file => new URL(file, self.registration.scope).href
             );
 
-            // AUFGABE 1:
-            // Fügt die Dateien zum Cache hinzu.
+            // AUFGABE 4: Fügt die Dateien zum Cache hinzu.
 
         })
     );

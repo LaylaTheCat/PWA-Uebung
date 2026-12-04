@@ -1,15 +1,22 @@
+
+// AUFGABE 2: Füge die fehlenden Werte in die leeren Anführungszeichen, diese ganze Zeile danach bitte löschen!!!
+
 {
     "name": "",
     "short_name": "",
+    "description": "",
     "start_url": "",
+    "scope": "./",
     "display": "",
     "background_color": "#f1f5f9",
     "theme_color": "",
+    "lang": "de",
     "icons": [
         {
             "src": "./icons.svg",
             "sizes": "any",
-            "type": "image/svg+xml"
+            "type": "image/svg+xml",
+            "purpose": "any"
         }
     ]
 }
